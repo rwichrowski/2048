@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">2048</string>
+    <string name="score">WYNIK</string>
+    <string name="best">NAJLEPSZY</string>
+    <string name="new_game">Nowa gra</string>
+    <string name="game_over_title">Koniec gry</string>
+    <string name="game_over_message">Brak możliwych ruchów. Spróbuj jeszcze raz!</string>
+    <string name="win_title">Wygrana!</string>
+    <string name="win_message">Gratulacje, osiągnąłeś 2048! Możesz grać dalej, zaczynając nową grę.</string>
+</resources>
